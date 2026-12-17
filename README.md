@@ -1,5 +1,13 @@
 # MultiDoc AI — How it works
 
+## Demo
+
+
+
+https://github.com/user-attachments/assets/12b32a02-6029-447d-96b2-4bd1de884c41
+
+
+
 1. [Ingestion (all formats)](#1-ingestion-all-formats)
 2. [Writing the answer](#2-writing-the-answer)
 3. [Settings](#3-settings)
